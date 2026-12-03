@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-26-swineepidatamx-deployment",
+  "version": "2026-12-03-pa05-map-reconciliation",
   "accessRegistry": [
     {
       "provider": "GitHub",
@@ -517,7 +517,7 @@
     {
       "system": "episuis",
       "module": "Web EPISUIS",
-      "summary": "Sitio institucional público de EPISUIS.",
+      "summary": "Sitio público de la firma EPISUIS.",
       "nodes": [
         {
           "id": "m",
@@ -1264,7 +1264,123 @@
           "planned"
         ]
       ],
-      "note": "Base privada operativa; no conectada a la portada pública. Detalles y evidencia en backend privado. Independiente de DiseasesMapMx y EPISUIS. Workstation no contiene datos ni exportaciones reales."
+      "note": "Base privada operativa; no conectada a la portada pública. Detalles y evidencia en backend privado. Infraestructura técnica separada de DiseasesMapMx y de las bases de Vigilancia y Producción; desarrollo EPISUIS, con datos científicos y usos autorizados diferenciados. Workstation no contiene datos ni exportaciones reales."
+    },
+    {
+      "system": "episuis",
+      "module": "EPISUIS Analítica",
+      "summary": "Prototipo privado de análisis local; sin backend transaccional nuevo ni despliegue web.",
+      "nodes": [
+        {
+          "id": "m",
+          "label": "EPISUIS Analítica",
+          "type": "module"
+        },
+        {
+          "id": "src",
+          "label": "GitHub repo privado: episuis/episuis-analitica",
+          "type": "source"
+        },
+        {
+          "id": "runtime",
+          "label": "R / Shiny / Quarto · ejecución local",
+          "type": "service"
+        },
+        {
+          "id": "in",
+          "label": "Exportaciones autorizadas Vigilancia",
+          "type": "source"
+        },
+        {
+          "id": "future",
+          "label": "Exportaciones SEDMX [PLANNED]",
+          "type": "planned"
+        }
+      ],
+      "edges": [
+        [
+          "m",
+          "src",
+          "fuente canónica"
+        ],
+        [
+          "src",
+          "runtime",
+          "ejecución"
+        ],
+        [
+          "in",
+          "runtime",
+          "importación autorizada"
+        ],
+        [
+          "future",
+          "runtime",
+          "integración futura",
+          "planned"
+        ]
+      ],
+      "note": "Datos y salidas reales fuera de Git. No existe conexión directa a bases ni servidor público según README; no presentar integración SED como activa."
+    },
+    {
+      "system": "proyectos",
+      "module": "Conocimiento científico aplicado",
+      "summary": "Fuente privada de conocimiento generalizable y reglas de comunicación.",
+      "nodes": [
+        {
+          "id": "m",
+          "label": "Conocimiento científico aplicado",
+          "type": "module"
+        },
+        {
+          "id": "src",
+          "label": "Repositorio privado de conocimiento científico",
+          "type": "source"
+        },
+        {
+          "id": "out",
+          "label": "Derivados científicos y de comunicación",
+          "type": "service"
+        }
+      ],
+      "edges": [
+        [
+          "m",
+          "src",
+          "fuente canónica"
+        ],
+        [
+          "src",
+          "out",
+          "derivación revisada"
+        ]
+      ],
+      "note": "No almacena una segunda copia de productos finales. No se publican contenidos privados ni rutas de acceso en este mapa."
+    },
+    {
+      "system": "proyectos",
+      "module": "Cuaderno de trabajo",
+      "summary": "Memoria privada del proceso; no fuente normativa ni duplicado de conocimiento.",
+      "nodes": [
+        {
+          "id": "m",
+          "label": "Cuaderno de trabajo",
+          "type": "module"
+        },
+        {
+          "id": "src",
+          "label": "Repositorio privado de notas",
+          "type": "source"
+        }
+      ],
+      "edges": [
+        [
+          "m",
+          "src",
+          "memoria versionada"
+        ]
+      ],
+      "note": "Sin frontend, backend ni publicación; los asuntos con repositorio propietario se documentan allí."
     }
   ],
   "rules": [

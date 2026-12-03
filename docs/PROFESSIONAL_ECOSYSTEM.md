@@ -14,7 +14,7 @@ Solo se incluyen tres raíces profesionales:
 
 - **ALJOGABA** — identidad profesional y académica principal.
 - **ALJOGABA ACADEMIC** — identidad académica de desarrollo científico e infraestructura.
-- **EPISUIS** — identidad institucional y presencia profesional.
+- **EPISUIS** — identidad empresarial y presencia profesional.
 
 Se excluyen deliberadamente cuentas y servicios de uso personal, entretenimiento, Club Entre Libros y Letras, Smoke Lab y servicios de consulta personal. Esos elementos pueden tener un inventario separado en el futuro, pero no deben mezclarse con esta vista.
 
@@ -23,7 +23,7 @@ Se excluyen deliberadamente cuentas y servicios de uso personal, entretenimiento
 1. Un correo asociado no implica necesariamente OAuth ni login social.
 2. Una organización GitHub es un contenedor de recursos, no una identidad que inicia sesión.
 3. Un perfil público y una cuenta de acceso pueden ser entidades diferentes.
-4. Las relaciones transversales se documentan cuando son reales; por ejemplo, el perfil académico de LinkedIn de ALJOGABA administra la página institucional de EPISUIS.
+4. Las relaciones transversales se documentan cuando son reales; por ejemplo, el perfil académico de LinkedIn de ALJOGABA administra la página empresarial de EPISUIS.
 5. Los servicios reservados para identidad de marca se distinguen de los activos operativos.
 6. No se almacenan contraseñas, passkeys, códigos MFA, recovery codes, API keys, tokens ni valores de secretos.
 
@@ -56,11 +56,11 @@ Se excluyen deliberadamente cuentas y servicios de uso personal, entretenimiento
 
 ### EPISUIS
 
-- correo institucional: `episuis@gmail.com`.
+- correo de la firma: `episuis@gmail.com`.
 - Facebook: `episuis@gmail.com` → perfil administrativo George Galindo → Página EPISUIS. El perfil administrador no se usa como presencia pública.
 - Instagram `@episuis`: acceso con `episuis@gmail.com`.
-- X `@episuis`: identidad institucional reservada / baja actividad.
-- LinkedIn Company Page EPISUIS: reserva de nombre / presencia institucional sin actividad; administrada desde el LinkedIn académico de ALJOGABA.
+- X `@episuis`: identidad de marca reservada / baja actividad.
+- LinkedIn Company Page EPISUIS: reserva de nombre / presencia de marca sin actividad; administrada desde el LinkedIn académico de ALJOGABA.
 - Hostinger: dominio `episuis.com.mx` bajo identidad EPISUIS.
 - GitHub Organization `episuis`: recurso organizacional; Owners `aljogaba` + `episuis-admin`.
 - Cloudflare EPISUIS: acceso directo con `aljogaba@gmail.com`.
@@ -79,6 +79,6 @@ Antes de agregar un servicio al mapa debe confirmarse al menos uno de estos punt
 - es un perfil profesional/académico usado o mantenido;
 - administra un activo profesional;
 - sostiene infraestructura activa;
-- funciona como identidad institucional reservada de forma deliberada.
+- funciona como identidad de marca reservada de forma deliberada.
 
 Si es exclusivamente personal o de consulta personal, queda fuera de Professional Ecosystem.

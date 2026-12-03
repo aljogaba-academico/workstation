@@ -146,7 +146,7 @@
     "id": "epi-analysis",
     "category": "Epidemiología y vigilancia",
     "name": "Analizar datos epidemiológicos",
-    "description": "Partir de datos estandarizados para generar análisis estadístico reproducible e interpretación.",
+    "description": "Generar análisis reproducible a partir de datos estandarizados y exportaciones autorizadas; utilizar EPISUIS Analítica cuando corresponda al alcance implementado.",
     "primarySystem": "episuis",
     "route": [
       "Base canónica",
@@ -465,6 +465,48 @@
       "Selección autorizada",
       "Backend",
       "Exportación versionada"
+    ]
+  },
+  {
+    "id": "episuis-analitica",
+    "category": "Epidemiología y vigilancia",
+    "name": "Analizar exportaciones autorizadas",
+    "description": "Usar la suite local EPISUIS Analítica para revisar y procesar exportaciones de Vigilancia; integración SED prevista.",
+    "primarySystem": "episuis",
+    "route": [
+      "Exportación autorizada",
+      "EPISUIS Analítica",
+      "Control de calidad",
+      "Descriptivos",
+      "Resultados"
+    ]
+  },
+  {
+    "id": "scientific-knowledge",
+    "category": "Identidad científica",
+    "name": "Consolidar conocimiento reutilizable",
+    "description": "Separar conocimiento generalizable de productos, fuentes y documentos específicos.",
+    "primarySystem": "proyectos",
+    "route": [
+      "Pregunta",
+      "Fuentes y evidencia",
+      "Conocimiento canónico",
+      "Revisión",
+      "Derivados autorizados"
+    ]
+  },
+  {
+    "id": "work-notebook",
+    "category": "Identidad científica",
+    "name": "Registrar una nota de trabajo",
+    "description": "Conservar avances de asuntos sin repositorio propietario, sin duplicar fuentes canónicas.",
+    "primarySystem": "proyectos",
+    "route": [
+      "Asunto",
+      "Comprobar fuente propia",
+      "Nota privada",
+      "Confirmación",
+      "Seguimiento"
     ]
   }
 ]

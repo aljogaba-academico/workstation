@@ -35,11 +35,11 @@
     "code": "EPISUIS",
     "name": "EPISUIS",
     "status": "hybrid",
-    "description": "Ecosistema técnico para vigilancia, producción y toma de decisiones en sistemas porcinos.",
+    "description": "Ecosistema empresarial independiente de soluciones técnicas para vigilancia, producción y análisis en sistemas porcinos.",
     "modules": [
       {
         "name": "Web EPISUIS",
-        "description": "Sitio institucional y puerta pública de entrada al ecosistema."
+        "description": "Sitio de la firma y puerta pública de entrada al ecosistema."
       },
       {
         "name": "Vigilancia EPISUIS",
@@ -48,6 +48,10 @@
       {
         "name": "EPISUIS Producción",
         "description": "Plataforma comercial para registro, seguimiento y gestión productiva; planes Esencial, Gestión e Integral."
+      },
+      {
+        "name": "EPISUIS Analítica",
+        "description": "Suite privada local R/Shiny/Quarto para procesar exportaciones autorizadas; prototipo en validación."
       }
     ],
     "links": [
@@ -98,7 +102,7 @@
     "code": "PROJECTS",
     "name": "Gestión de proyectos científicos",
     "status": "private",
-    "description": "Arquitectura docs-as-code para formular, organizar, tejer y derivar proyectos territoriales y de investigación desde fuentes canónicas versionadas.",
+    "description": "Infraestructura personal de proyectos, conocimiento científico reutilizable, comunicación y memoria de trabajo, con fuentes privadas diferenciadas.",
     "modules": [
       {
         "name": "Proyectos territoriales",
@@ -107,6 +111,14 @@
       {
         "name": "Investigación académica",
         "description": "Entidades, conocimiento, referencias, propuestas, perfiles, tejido documental y productos académicos."
+      },
+      {
+        "name": "Conocimiento científico aplicado",
+        "description": "Conocimiento generalizable y comunicación científica; fuentes canónicas y productos derivados diferenciados."
+      },
+      {
+        "name": "Cuaderno de trabajo",
+        "description": "Memoria privada del proceso de trabajo para asuntos sin fuente propia; no sustituye repositorios canónicos."
       }
     ],
     "links": []
@@ -115,16 +127,16 @@
     "id": "swineepidatamx",
     "code": "SEDMX",
     "name": "SwineEpiDataMx",
-    "status": "private",
-    "description": "Longitudinal Swine Epidemiological Data Infrastructure for Mexico. Infraestructura científica privada e independiente; base de datos privada operativa y portada pública.",
+    "status": "hybrid",
+    "description": "Longitudinal Swine Epidemiological Data Infrastructure for Mexico. Desarrollo EPISUIS de infraestructura epidemiológica, con investigación y datos privados separados de la oferta tecnológica; portada pública.",
     "modules": [
       {
         "name": "Administración y documentación",
-        "description": "Portada pública, documentación integral canónica y frontend administrativo privado previsto."
+        "description": "Portada pública y documentación integral; frontend administrativo privado previsto."
       },
       {
         "name": "Infraestructura de datos",
-        "description": "PostgreSQL/PostGIS privado en Supabase, especificaciones técnicas, seguridad e ingestión; exportación privada prevista."
+        "description": "PostgreSQL/PostGIS privado independiente, seguridad e ingestión; exportación privada prevista."
       }
     ],
     "links": [

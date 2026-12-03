@@ -1,6 +1,6 @@
 # ALJOGABA OS — Infrastructure Relationship Audit
 
-Última revisión: 2026-11-24
+Última revisión: 2026-12-03
 
 ## Fuente canónica
 
@@ -8,7 +8,7 @@ La fuente canónica para los diagramas **Module Infrastructure** es:
 
 `data/infrastructure.json`
 
-`data/workstation.json` conserva una instantánea/fallback histórico de infraestructura, pero no debe utilizarse para introducir nuevas relaciones. Toda corrección de cuentas, accesos, despliegues y dependencias por módulo debe realizarse primero en `data/infrastructure.json`.
+`data/workstation.json` conserva tecnologías, salidas, operaciones y proyectos no-core; no mantiene una segunda fuente de relaciones. Toda corrección de cuentas, accesos, despliegues y dependencias por módulo debe realizarse primero en `data/infrastructure.json`.
 
 ## Regla de modelado
 
@@ -398,3 +398,10 @@ Este registro es public-safe por decisión del propietario del repositorio. Pued
 - códigos MFA o recuperación;
 - archivos `.env`;
 - enlaces administrativos sensibles que concedan acceso.
+
+## Reconciliación de módulos y rutas — 2026-12-03
+- EPISUIS Analítica: fuente privada, prototipo R/Shiny/Quarto local; recibe exportaciones autorizadas de Vigilancia. SEDMX previsto; no agregar backend, despliegue o conexión directa no implementados.
+- Conocimiento científico aplicado y Cuaderno de trabajo: módulos privados dentro de Gestión de proyectos científicos, sin publicación de sus contenidos ni duplicación de fuentes. El cuaderno conserva memoria del proceso; el sistema de conocimiento conserva principios generalizables y reglas de comunicación.
+- SwineEpiDataMx: desarrollo EPISUIS, base privada y portada pública; infraestructura independiente de otras bases y separación de datos de investigación, permisos y oferta tecnológica. No afirmar conexión frontend/backend activa.
+- DMX: arquitectura existente sin alteración. El mapa describe lo que está implementado, no una separación futura.
+- Se conservan cinco sistemas, 19 módulos, 4 herramientas y 36 rutas. Las relaciones nuevas viven únicamente en data/infrastructure.json; no incorporar información de facturación, respaldos, credenciales ni contenidos privados a la vista pública.

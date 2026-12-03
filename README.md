@@ -18,19 +18,19 @@ La workstation **no sustituye las fuentes canónicas** de EPISUIS, DiseasesMapMx
 ## Inventario canónico
 
 - **5 Systems**
-- **16 Modules**
+- **19 Modules**
 - **4 Tools**
-- **33 Mission Routes**
+- **36 Mission Routes**
 
-Los contadores se derivan de los archivos de datos; no se mantienen manualmente en la interfaz.
+Los contadores se derivan de los archivos de datos; no se mantienen manualmente en la interfaz. Se conservan los cinco sistemas y su composición visual; los módulos y rutas se amplían en sus fuentes canónicas sin rediseñar el radar.
 
 ### Systems
 
 1. **Perfil profesional** — Web profesional, Herramientas, CV canónico, Notas técnicas.
-2. **EPISUIS** — Web EPISUIS, Vigilancia EPISUIS, EPISUIS Producción.
+2. **EPISUIS** — Web EPISUIS, Vigilancia EPISUIS, EPISUIS Producción y EPISUIS Analítica (prototipo local privado).
 3. **DiseasesMapMx** — Portal público, Dashboard, Sequence Analysis, Catálogo molecular y curación, Portal de colaboradores.
-4. **Gestión de proyectos científicos** — Proyectos territoriales, Investigación académica.
-5. **SwineEpiDataMx** — Administración y documentación, Infraestructura de datos. Sistema científico privado con portada pública en Cloudflare Pages y base privada independiente en Supabase; administración autenticada pendiente.
+4. **Gestión de proyectos científicos** — Proyectos territoriales, Investigación académica, Conocimiento científico aplicado y Cuaderno de trabajo.
+5. **SwineEpiDataMx** — Administración y documentación, Infraestructura de datos. Desarrollo EPISUIS con infraestructura de datos privada independiente y portada pública en Cloudflare Pages; investigación y datos autorizados separados de la oferta tecnológica; administración autenticada pendiente.
 
 ### Tools
 
@@ -194,7 +194,7 @@ Para evitar entropía documental:
 2. Un flujo detallado vive en **un solo documento canónico** dentro de `docs/`.
 3. No se crean documentos nuevos si un documento existente puede absorber correctamente el cambio.
 4. No se copian bloques completos entre README y `docs/`; se enlazan.
-5. Código, datos y documentación deben describir el mismo estado operativo.
+5. Código, datos y documentación deben describir el mismo estado operativo. Preservar la composición visual, navegación, componentes, estilos y comportamiento responsivo homologados; priorizar cambios de fuentes de datos y verificar la interfaz antes de aprobar un cambio visual. No introducir textos o elementos que rompan la jerarquía existente.
 
 ## Seguridad
 
