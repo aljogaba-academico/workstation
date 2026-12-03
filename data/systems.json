@@ -35,7 +35,7 @@
     "code": "EPISUIS",
     "name": "EPISUIS",
     "status": "hybrid",
-    "description": "Ecosistema empresarial independiente de soluciones técnicas para vigilancia, producción y análisis en sistemas porcinos.",
+    "description": "Familia empresarial independiente: Vigilancia, Producción, Analítica y SwineEpiDataMx.",
     "modules": [
       {
         "name": "Web EPISUIS",
@@ -58,6 +58,10 @@
       {
         "label": "WEB EPISUIS",
         "url": "https://episuis.com.mx"
+      },
+      {
+        "label": "SWINEEPIDATAMX · FAMILIA EPISUIS",
+        "url": "https://swineepidatamx.pages.dev/"
       }
     ]
   },
@@ -128,7 +132,7 @@
     "code": "SEDMX",
     "name": "SwineEpiDataMx",
     "status": "hybrid",
-    "description": "Longitudinal Swine Epidemiological Data Infrastructure for Mexico. Desarrollo EPISUIS de infraestructura epidemiológica, con investigación y datos privados separados de la oferta tecnológica; portada pública.",
+    "description": "Familia EPISUIS · Longitudinal Swine Epidemiological Data Infrastructure for Mexico. Infraestructura de datos privada e independiente de otros productos; portada pública.",
     "modules": [
       {
         "name": "Administración y documentación",
@@ -145,12 +149,8 @@
         "url": "https://swineepidatamx.pages.dev/"
       },
       {
-        "label": "WEB / DOCS [PRIVATE]",
-        "url": "https://github.com/SwineEpiDataMx/web"
-      },
-      {
-        "label": "BACKEND [PRIVATE]",
-        "url": "https://github.com/SwineEpiDataMx/backend"
+        "label": "FAMILIA EPISUIS",
+        "url": "https://episuis.com.mx/"
       }
     ]
   }

@@ -187,7 +187,7 @@
         </div>
         <div class="professional-ecosystem-map"></div>
         <section class="professional-ecosystem-directory"></section>
-        <p class="professional-ecosystem-note">El mapa documenta identidades, métodos de acceso, perfiles, recursos y presencia profesional. No almacena contraseñas, códigos MFA, recovery codes, API keys ni valores de secretos.</p>
+        <p class="professional-ecosystem-note">Mapa público de identidades conceptuales, perfiles, recursos y presencia profesional. Los detalles de acceso se conservan en documentación privada.</p>
       </div>`;
   }
 

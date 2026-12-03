@@ -1,15 +1,13 @@
 {
-  "version": "2026-11-19-supabase-account-access",
-  "scope": "Ecosistema profesional, académico e institucional. Excluye cuentas y servicios de uso personal, Club Entre Libros y Letras, Smoke Lab, entretenimiento y consulta personal.",
+  "version": "2026-12-03-pa05-public-safe",
+  "scope": "Mapa público de identidades, recursos y presencia profesional; los accesos específicos permanecen en documentación privada.",
   "identities": [
     {
       "id": "aljogaba",
       "label": "ALJOGABA",
       "subtitle": "Identidad profesional y académica principal",
       "emails": [
-        "aljogaba@gmail.com",
-        "jorge.inifap@gmail.com",
-        "galindo.alberto@inifap.gob.mx"
+        "Acceso gestionado de forma privada"
       ]
     },
     {
@@ -17,7 +15,7 @@
       "label": "ALJOGABA ACADEMIC",
       "subtitle": "Identidad académica de desarrollo científico e infraestructura",
       "emails": [
-        "aljogaba.academico@gmail.com"
+        "Acceso gestionado de forma privada"
       ]
     },
     {
@@ -25,7 +23,7 @@
       "label": "EPISUIS",
       "subtitle": "Identidad empresarial y presencia profesional",
       "emails": [
-        "episuis@gmail.com"
+        "Acceso gestionado de forma privada"
       ]
     }
   ],
@@ -35,44 +33,44 @@
       "root": "aljogaba",
       "label": "ALJOGABA",
       "kind": "identity",
-      "detail": "Identidad profesional/académica principal"
+      "detail": "Identidad profesional y académica"
     },
     {
       "id": "mail-main",
       "root": "aljogaba",
-      "label": "aljogaba@gmail.com",
+      "label": "Correo profesional",
       "kind": "account",
-      "detail": "Correo principal profesional"
+      "detail": "Referencia operativa privada"
     },
     {
       "id": "mail-inifap-x",
       "root": "aljogaba",
-      "label": "jorge.inifap@gmail.com",
+      "label": "Identidad auxiliar",
       "kind": "account",
-      "detail": "Correo asociado a X @aljogaba"
+      "detail": "Referencia operativa privada"
     },
     {
       "id": "mail-inifap-inst",
       "root": "aljogaba",
-      "label": "galindo.alberto@inifap.gob.mx",
+      "label": "Correo institucional",
       "kind": "account",
-      "detail": "Correo institucional verificado / secundario en ResearchGate"
+      "detail": "Referencia operativa privada"
     },
     {
       "id": "web-profile",
       "root": "aljogaba",
       "label": "Perfil profesional",
       "kind": "hub",
-      "detail": "Directorio central del ecosistema académico",
+      "detail": "Punto de navegación público",
       "url": "https://aljogaba.github.io/",
       "status": "activo"
     },
     {
       "id": "github-main",
       "root": "aljogaba",
-      "label": "GitHub · aljogaba",
+      "label": "GitHub · ALJOGABA",
       "kind": "service",
-      "detail": "Código, herramientas, perfil profesional y Owner de episuis",
+      "detail": "Servicio técnico; acceso gestionado",
       "url": "https://github.com/aljogaba",
       "status": "activo"
     },
@@ -81,7 +79,7 @@
       "root": "aljogaba",
       "label": "ORCID · 0000-0003-4223-6161",
       "kind": "academic",
-      "detail": "Identificador académico principal · 2FA activo · sin alternate sign-in",
+      "detail": "Perfil o recurso académico",
       "url": "https://orcid.org/0000-0003-4223-6161",
       "status": "activo"
     },
@@ -90,7 +88,7 @@
       "root": "aljogaba",
       "label": "Google Scholar",
       "kind": "academic",
-      "detail": "Perfil bibliométrico · acceso con aljogaba@gmail.com · afiliación INIFAP verificada",
+      "detail": "Perfil o recurso académico",
       "status": "activo"
     },
     {
@@ -98,23 +96,23 @@
       "root": "aljogaba",
       "label": "ResearchGate",
       "kind": "academic",
-      "detail": "Principal: aljogaba@gmail.com · adicional: galindo.alberto@inifap.gob.mx",
+      "detail": "Perfil o recurso académico",
       "url": "https://www.researchgate.net/profile/Alberto-Jorge-Galindo-Barboza-2",
       "status": "activo"
     },
     {
       "id": "elsevier",
       "root": "aljogaba",
-      "label": "Elsevier account",
+      "label": "Cuenta editorial",
       "kind": "account",
-      "detail": "Cuenta paraguas · acceso con aljogaba@gmail.com"
+      "detail": "Referencia operativa privada"
     },
     {
       "id": "scopus",
       "root": "aljogaba",
       "label": "Scopus · Author ID 36666208000",
       "kind": "academic",
-      "detail": "Perfil de autor conectado a Elsevier y ORCID",
+      "detail": "Perfil o recurso académico",
       "url": "https://www.scopus.com/authid/detail.uri?authorId=36666208000",
       "status": "activo"
     },
@@ -123,7 +121,7 @@
       "root": "aljogaba",
       "label": "Mendeley",
       "kind": "academic",
-      "detail": "Acceso con la misma cuenta Elsevier / aljogaba@gmail.com",
+      "detail": "Perfil o recurso académico",
       "url": "https://www.mendeley.com/",
       "status": "activo"
     },
@@ -132,7 +130,7 @@
       "root": "aljogaba",
       "label": "Semantic Scholar",
       "kind": "academic",
-      "detail": "Acceso con aljogaba@gmail.com · ORCID visible en el perfil",
+      "detail": "Perfil o recurso académico",
       "url": "https://www.semanticscholar.org/author/2327092786",
       "status": "activo"
     },
@@ -141,7 +139,7 @@
       "root": "aljogaba",
       "label": "SciProfiles",
       "kind": "academic",
-      "detail": "Cuenta principal verificada: aljogaba@gmail.com",
+      "detail": "Perfil o recurso académico",
       "url": "https://sciprofiles.com/",
       "status": "activo"
     },
@@ -150,8 +148,7 @@
       "root": "aljogaba",
       "label": "NCBI / My NCBI",
       "kind": "academic",
-      "detail": "Correo confirmado aljogaba@gmail.com · login vinculado por ORCID",
-      "url": "https://www.ncbi.nlm.nih.gov/account/",
+      "detail": "Perfil o recurso académico",
       "status": "activo"
     },
     {
@@ -159,7 +156,7 @@
       "root": "aljogaba",
       "label": "GenBank",
       "kind": "academic",
-      "detail": "Repositorio de secuencias · acceso operativo vía NCBI/ORCID",
+      "detail": "Perfil o recurso académico",
       "url": "https://www.ncbi.nlm.nih.gov/genbank/",
       "status": "activo"
     },
@@ -168,7 +165,7 @@
       "root": "aljogaba",
       "label": "Web of Science Researcher Profile",
       "kind": "academic",
-      "detail": "Relación autorizada desde ORCID · acceso directo no confirmado",
+      "detail": "Perfil o recurso académico",
       "url": "https://www.webofscience.com/",
       "status": "conectado-no-operativo"
     },
@@ -177,7 +174,7 @@
       "root": "aljogaba",
       "label": "X · @aljogaba",
       "kind": "social",
-      "detail": "Perfil académico/profesional · asociado a jorge.inifap@gmail.com",
+      "detail": "Presencia profesional pública",
       "url": "https://x.com/aljogaba",
       "status": "activo"
     },
@@ -186,7 +183,7 @@
       "root": "aljogaba",
       "label": "LinkedIn · Alberto Jorge Galindo Barboza",
       "kind": "social",
-      "detail": "Perfil exclusivamente académico/profesional · administra la página EPISUIS",
+      "detail": "Presencia profesional pública",
       "url": "https://www.linkedin.com/in/alberto-jorge-galindo-barboza-89326515b/",
       "status": "activo"
     },
@@ -195,21 +192,21 @@
       "root": "academic",
       "label": "ALJOGABA ACADEMIC",
       "kind": "identity",
-      "detail": "Desarrollo científico e infraestructura"
+      "detail": "Identidad científica y de desarrollo"
     },
     {
       "id": "mail-academic",
       "root": "academic",
-      "label": "aljogaba.academico@gmail.com",
+      "label": "Correo académico",
       "kind": "account",
-      "detail": "Correo académico"
+      "detail": "Referencia operativa privada"
     },
     {
       "id": "github-academic",
       "root": "academic",
-      "label": "GitHub · aljogaba-academico",
+      "label": "GitHub · ALJOGABA ACADEMIC",
       "kind": "service",
-      "detail": "Cuenta académica · Owner confirmado de DiseasesMapMx",
+      "detail": "Servicio técnico; acceso gestionado",
       "url": "https://github.com/aljogaba-academico",
       "status": "activo"
     },
@@ -218,7 +215,7 @@
       "root": "academic",
       "label": "GitHub Organization · DiseasesMapMx",
       "kind": "resource",
-      "detail": "Contenedor de repositorios; no es identidad de login",
+      "detail": "Recurso del ecosistema",
       "url": "https://github.com/DiseasesMapMx",
       "status": "activo"
     },
@@ -227,7 +224,7 @@
       "root": "academic",
       "label": "ALJOGABA OS · Workstation",
       "kind": "hub",
-      "detail": "Mapa operativo del ecosistema profesional y científico",
+      "detail": "Punto de navegación público",
       "url": "https://aljogaba-academico.github.io/workstation/",
       "status": "activo"
     },
@@ -236,8 +233,7 @@
       "root": "academic",
       "label": "Cloudflare · DiseasesMapMx",
       "kind": "infra",
-      "detail": "Acceso directo con correo académico · 2FA TOTP + email · un Super Administrator",
-      "url": "https://dash.cloudflare.com/",
+      "detail": "Proveedor de infraestructura; administración privada",
       "status": "activo"
     },
     {
@@ -245,7 +241,7 @@
       "root": "academic",
       "label": "Worker · diseasesmapmx-web",
       "kind": "resource",
-      "detail": "Static-assets Worker · main auto deploy · previews de ramas habilitados",
+      "detail": "Recurso del ecosistema",
       "url": "https://diseasesmapmx-web.diseasesmapmx.workers.dev",
       "status": "activo"
     },
@@ -254,7 +250,7 @@
       "root": "academic",
       "label": "Supabase · DiseasesMapMx",
       "kind": "infra",
-      "detail": "Acceso: aljogaba.academico@gmail.com → GitHub aljogaba-academico → Organization DiseasesMapMx / DiseasesMapMx Production",
+      "detail": "Proveedor de infraestructura; administración privada",
       "url": "https://supabase.com/dashboard",
       "status": "activo"
     },
@@ -263,8 +259,7 @@
       "root": "academic",
       "label": "Render · Workspace DiseasesMapMx",
       "kind": "infra",
-      "detail": "Acceso: correo académico → GitHub aljogaba-academico · un Admin",
-      "url": "https://dashboard.render.com/",
+      "detail": "Proveedor de infraestructura; administración privada",
       "status": "activo"
     },
     {
@@ -272,7 +267,7 @@
       "root": "academic",
       "label": "diseasesmapmx-analysis-engine",
       "kind": "resource",
-      "detail": "Web Service Docker · main · Auto-Deploy · Virginia (US East) · Free · sin disco persistente",
+      "detail": "Recurso del ecosistema",
       "url": "https://diseasesmapmx-analysis-engine.onrender.com",
       "status": "activo"
     },
@@ -281,21 +276,21 @@
       "root": "episuis",
       "label": "EPISUIS",
       "kind": "identity",
-      "detail": "Identidad empresarial profesional"
+      "detail": "Identidad empresarial"
     },
     {
       "id": "mail-episuis",
       "root": "episuis",
-      "label": "episuis@gmail.com",
+      "label": "Correo de la firma",
       "kind": "account",
-      "detail": "Correo de la firma"
+      "detail": "Referencia operativa privada"
     },
     {
       "id": "web-episuis",
       "root": "episuis",
       "label": "episuis.com.mx",
       "kind": "hub",
-      "detail": "Sitio institucional público",
+      "detail": "Punto de navegación público",
       "url": "https://episuis.com.mx/",
       "status": "activo"
     },
@@ -304,23 +299,23 @@
       "root": "episuis",
       "label": "Hostinger",
       "kind": "infra",
-      "detail": "Gestión del dominio episuis.com.mx · identidad EPISUIS",
+      "detail": "Proveedor de infraestructura; administración privada",
       "url": "https://www.hostinger.com/",
       "status": "activo"
     },
     {
       "id": "fb-admin",
       "root": "episuis",
-      "label": "Facebook admin · George Galindo",
+      "label": "Administración de presencia social",
       "kind": "account",
-      "detail": "Perfil de soporte administrativo; sin uso social ni presencia pública"
+      "detail": "Referencia operativa privada"
     },
     {
       "id": "fb-page",
       "root": "episuis",
       "label": "Facebook Page · EPISUIS",
       "kind": "social",
-      "detail": "Activo público administrado por George Galindo",
+      "detail": "Presencia profesional pública",
       "url": "https://www.facebook.com/profile.php?id=61587832233674",
       "status": "activo"
     },
@@ -329,7 +324,7 @@
       "root": "episuis",
       "label": "Instagram · @episuis",
       "kind": "social",
-      "detail": "Presencia institucional · acceso con episuis@gmail.com",
+      "detail": "Presencia profesional pública",
       "url": "https://www.instagram.com/episuis/",
       "status": "activo"
     },
@@ -338,7 +333,7 @@
       "root": "episuis",
       "label": "X · @episuis",
       "kind": "social",
-      "detail": "Reserva de identidad / baja actividad",
+      "detail": "Presencia profesional pública",
       "url": "https://x.com/episuis",
       "status": "reserva"
     },
@@ -347,7 +342,7 @@
       "root": "episuis",
       "label": "LinkedIn Company Page · EPISUIS",
       "kind": "social",
-      "detail": "Reserva de nombre / presencia de marca sin actividad · administrada desde LinkedIn académico ALJOGABA",
+      "detail": "Presencia profesional pública",
       "url": "https://www.linkedin.com/company/111901502/",
       "status": "reserva"
     },
@@ -356,7 +351,7 @@
       "root": "episuis",
       "label": "GitHub Organization · episuis",
       "kind": "resource",
-      "detail": "Contenedor de repositorios; Owners: aljogaba + episuis-admin",
+      "detail": "Recurso del ecosistema",
       "url": "https://github.com/episuis",
       "status": "activo"
     },
@@ -365,8 +360,7 @@
       "root": "episuis",
       "label": "Cloudflare · EPISUIS",
       "kind": "infra",
-      "detail": "Acceso directo: aljogaba@gmail.com · Super Administrator · 2FA TOTP + email",
-      "url": "https://dash.cloudflare.com/",
+      "detail": "Proveedor de infraestructura; administración privada",
       "status": "activo"
     },
     {
@@ -374,7 +368,7 @@
       "root": "episuis",
       "label": "Supabase · EPISUIS",
       "kind": "infra",
-      "detail": "Acceso operativo: aljogaba@gmail.com → GitHub aljogaba → MFA propio Supabase (dos factores registrados 2026-11-19) → Organization EPISUIS / vigilancia-episuis. episuis-admin: no usar para Vigilancia; sin organizaciones visibles en sesión revisada el 2026-11-19.",
+      "detail": "Proveedor de infraestructura; administración privada",
       "url": "https://supabase.com/dashboard",
       "status": "activo"
     },
@@ -383,7 +377,7 @@
       "root": "episuis",
       "label": "Resend · Team EPISUIS",
       "kind": "infra",
-      "detail": "Login por Google o GitHub aljogaba · MFA activo · dominio episuis.com.mx",
+      "detail": "Proveedor de infraestructura; administración privada",
       "url": "https://resend.com/",
       "status": "activo"
     },
@@ -392,7 +386,7 @@
       "root": "episuis",
       "label": "Vigilancia EPISUIS",
       "kind": "resource",
-      "detail": "Cloudflare Pages + Supabase + Resend",
+      "detail": "Recurso del ecosistema",
       "url": "https://vigilancia-episuis.pages.dev",
       "status": "activo"
     },
@@ -401,8 +395,17 @@
       "root": "episuis",
       "label": "EPISUIS Producción",
       "kind": "resource",
-      "detail": "Cloudflare Worker + Supabase produccion-episuis",
+      "detail": "Recurso del ecosistema",
       "url": "https://episuis-produccion.aljogaba.workers.dev",
+      "status": "activo"
+    },
+    {
+      "id": "sedmx-family",
+      "root": "episuis",
+      "kind": "resource",
+      "label": "SwineEpiDataMx",
+      "detail": "Producto de la familia EPISUIS; infraestructura de datos separada.",
+      "url": "https://swineepidatamx.pages.dev/",
       "status": "activo"
     }
   ],
@@ -420,7 +423,7 @@
     [
       "aljogaba",
       "mail-inifap-inst",
-      "correo institucional"
+      "relación operativa"
     ],
     [
       "aljogaba",
@@ -430,7 +433,7 @@
     [
       "mail-main",
       "github-main",
-      "acceso"
+      "relación operativa"
     ],
     [
       "mail-main",
@@ -440,7 +443,7 @@
     [
       "mail-main",
       "scholar",
-      "acceso"
+      "relación operativa"
     ],
     [
       "mail-main",
@@ -450,12 +453,12 @@
     [
       "mail-inifap-inst",
       "researchgate",
-      "correo adicional"
+      "relación operativa"
     ],
     [
       "mail-main",
       "elsevier",
-      "acceso"
+      "relación operativa"
     ],
     [
       "elsevier",
@@ -465,7 +468,7 @@
     [
       "elsevier",
       "mendeley",
-      "acceso"
+      "relación operativa"
     ],
     [
       "orcid",
@@ -475,22 +478,22 @@
     [
       "mail-main",
       "semantic",
-      "acceso"
+      "relación operativa"
     ],
     [
       "mail-main",
       "sciprofiles",
-      "acceso"
+      "relación operativa"
     ],
     [
       "mail-main",
       "ncbi",
-      "correo recuperación"
+      "relación operativa"
     ],
     [
       "orcid",
       "ncbi",
-      "linked account / login"
+      "relación operativa"
     ],
     [
       "ncbi",
@@ -505,7 +508,7 @@
     [
       "mail-inifap-x",
       "x-main",
-      "acceso"
+      "relación operativa"
     ],
     [
       "aljogaba",
@@ -520,12 +523,12 @@
     [
       "mail-academic",
       "github-academic",
-      "acceso"
+      "relación operativa"
     ],
     [
       "github-academic",
       "github-dmx",
-      "Owner / administración"
+      "relación operativa"
     ],
     [
       "academic",
@@ -535,7 +538,7 @@
     [
       "mail-academic",
       "cf-dmx",
-      "acceso directo"
+      "relación operativa"
     ],
     [
       "cf-dmx",
@@ -545,12 +548,12 @@
     [
       "github-academic",
       "supabase-dmx",
-      "OAuth / acceso"
+      "relación operativa"
     ],
     [
       "github-academic",
       "render-dmx",
-      "login + deploy credentials"
+      "relación operativa"
     ],
     [
       "render-dmx",
@@ -565,12 +568,12 @@
     [
       "episuis",
       "web-episuis",
-      "presencia institucional"
+      "presencia empresarial"
     ],
     [
       "mail-episuis",
       "hostinger",
-      "acceso"
+      "relación operativa"
     ],
     [
       "hostinger",
@@ -580,32 +583,32 @@
     [
       "mail-episuis",
       "fb-admin",
-      "acceso"
+      "relación operativa"
     ],
     [
       "fb-admin",
       "fb-page",
-      "administra"
+      "relación operativa"
     ],
     [
       "mail-episuis",
       "ig-episuis",
-      "acceso"
+      "relación operativa"
     ],
     [
       "mail-episuis",
       "x-episuis",
-      "acceso"
+      "relación operativa"
     ],
     [
       "linkedin-main",
       "linkedin-episuis",
-      "administra"
+      "relación operativa"
     ],
     [
       "episuis",
       "linkedin-episuis",
-      "activo institucional"
+      "activo empresarial"
     ],
     [
       "episuis",
@@ -615,12 +618,12 @@
     [
       "mail-main",
       "cf-episuis",
-      "acceso directo"
+      "relación operativa"
     ],
     [
       "github-main",
       "supabase-episuis",
-      "OAuth / acceso"
+      "relación operativa"
     ],
     [
       "mail-main",
@@ -651,6 +654,11 @@
       "supabase-episuis",
       "produccion",
       "backend"
+    ],
+    [
+      "episuis",
+      "sedmx-family",
+      "familia de productos"
     ]
   ]
 }

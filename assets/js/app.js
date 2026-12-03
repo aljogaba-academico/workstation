@@ -661,7 +661,7 @@ function openAbout() {
         <p>Estación de mando para ubicar sistemas, misiones, herramientas, infraestructura, tecnologías y salidas dentro del ecosistema científico.</p>
         <p><strong>Principio:</strong> la workstation no reemplaza las fuentes canónicas. Indica dónde están, cómo se relacionan y por dónde entrar.</p>
         <div class="telemetry-flow compact-flow">${["SYSTEMS","MISSIONS","TOOLS","INFRA","OUTPUTS"].map((x, i) => `<span><i></i>${x}</span>${i < 4 ? `<b></b>` : ""}`).join("")}</div>
-        <p><small>GitHub Pages es público. No se almacenan credenciales, tokens, API keys, contraseñas, MFA ni rutas administrativas sensibles.</small></p>
+        <p><small>Código: <a href="https://github.com/aljogaba-academico/workstation/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a>. Contenidos originales independientes: <a href="https://github.com/aljogaba-academico/workstation#licencia-y-derechos-de-uso" target="_blank" rel="noopener">derechos y alcance</a>. Accesos detallados en documentación privada.</small></p>
       </div>`
   });
 }

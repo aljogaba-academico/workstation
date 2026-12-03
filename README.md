@@ -11,7 +11,7 @@ ALJOGABA OS responde cuatro preguntas operativas:
 1. ¿Qué sistema, módulo o herramienta debo usar?
 2. ¿Dónde vive cada componente técnico?
 3. ¿Cómo se relacionan los sistemas y su infraestructura?
-4. ¿Con qué identidad/cuenta se accede a cada proveedor?
+4. ¿Qué identidad conceptual y proveedor sostienen cada recurso?
 
 La workstation **no sustituye las fuentes canónicas** de EPISUIS, DiseasesMapMx, Perfil profesional o Gestión de proyectos científicos. Es una capa pública de orientación, navegación y memoria operativa. Registra infraestructura y rutas de uso, no los proyectos científicos concretos, sus hipótesis, metodologías, datos ni resultados.
 
@@ -27,10 +27,10 @@ Los contadores se derivan de los archivos de datos; no se mantienen manualmente 
 ### Systems
 
 1. **Perfil profesional** — Web profesional, Herramientas, CV canónico, Notas técnicas.
-2. **EPISUIS** — Web EPISUIS, Vigilancia EPISUIS, EPISUIS Producción y EPISUIS Analítica (prototipo local privado).
+2. **EPISUIS** — Web EPISUIS, Vigilancia EPISUIS, EPISUIS Producción y EPISUIS Analítica (prototipo local privado). SwineEpiDataMx integra esta familia de productos y conserva un nodo técnico propio.
 3. **DiseasesMapMx** — Portal público, Dashboard, Sequence Analysis, Catálogo molecular y curación, Portal de colaboradores.
 4. **Gestión de proyectos científicos** — Proyectos territoriales, Investigación académica, Conocimiento científico aplicado y Cuaderno de trabajo.
-5. **SwineEpiDataMx** — Administración y documentación, Infraestructura de datos. Desarrollo EPISUIS con infraestructura de datos privada independiente y portada pública en Cloudflare Pages; investigación y datos autorizados separados de la oferta tecnológica; administración autenticada pendiente.
+5. **SwineEpiDataMx** — Administración y documentación, Infraestructura de datos. Producto de la familia EPISUIS con infraestructura de datos privada independiente y portada pública en Cloudflare Pages; investigación y datos autorizados separados de la oferta tecnológica; administración autenticada pendiente.
 
 ### Tools
 
@@ -196,24 +196,15 @@ Para evitar entropía documental:
 4. No se copian bloques completos entre README y `docs/`; se enlazan.
 5. Código, datos y documentación deben describir el mismo estado operativo. Preservar la composición visual, navegación, componentes, estilos y comportamiento responsivo homologados; priorizar cambios de fuentes de datos y verificar la interfaz antes de aprobar un cambio visual. No introducir textos o elementos que rompan la jerarquía existente.
 
-## Seguridad
+## Seguridad y privacidad del mapa
 
-GitHub Pages es público. ALJOGABA OS puede mostrar nombres operativos, repositorios privados por nombre, correos usados como identificadores de cuenta y relaciones administrativas confirmadas, pero nunca almacena:
-
-- contraseñas;
-- tokens;
-- API keys;
-- MFA / recovery codes;
-- `.env`;
-- secretos de backend;
-- service-role/secret keys;
-- enlaces administrativos sensibles que concedan acceso.
+La publicación contiene identidades conceptuales, relaciones técnicas y enlaces públicos útiles. Las cuentas concretas de inicio de sesión, detalles de autenticación, administración y recuperación se conservan en un directorio operativo privado separado. No incluir credenciales, secretos, claves, rutas administrativas, datos reales ni detalles innecesarios. La retirada del contenido vigente no elimina copias o commits históricos; no se reescribió el historial.
 
 ## Licencia y derechos de uso
 
-El **código fuente** de este repositorio se distribuye bajo la **MIT License**; consultar `LICENSE`.
+El código fuente propio de Workstation se mantiene bajo la [MIT License](LICENSE), incluido el permiso sobre documentación asociada que corresponda al texto MIT. Los permisos previamente concedidos se respetan sin revocación retroactiva.
 
-La licencia MIT **no cubre automáticamente** la documentación, los textos editoriales, los archivos de datos y configuración que describen el ecosistema personal/profesional, la identidad visual, el nombre **ALJOGABA OS**, logotipos, marcas ni otros contenidos creativos o de identidad propios. Salvo indicación expresa en contrario, esos materiales permanecen bajo copyright de **Alberto Jorge Galindo Barboza** y no se autoriza su reutilización, redistribución o adaptación por el solo hecho de estar visibles en este repositorio público.
+Los contenidos originales independientes del software —textos editoriales, datos del ecosistema, identidad visual, nombre, logotipos y demás materiales de identidad— se reservan en la medida en que existan derechos propios y no hayan sido previamente licenciados. No se reivindican derechos sobre hechos, métodos generales ni materiales de terceros. Los componentes de terceros conservan sus licencias respectivas. Consultar el texto MIT; esta aclaración no restringe permisos MIT ya concedidos.
 
 ## Principio rector
 
