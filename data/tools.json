@@ -5,7 +5,7 @@
     "fullName": "Simulador Integral de Producción Porcina",
     "category": "PRODUCCIÓN",
     "status": "development",
-    "description": "Simulación técnico-económica de flujo productivo, inventarios, alimentación, costos, escenarios y resultados en sistemas porcícolas.",
+    "description": "Simulación técnico-económica de flujo productivo, inventarios, alimentación, costos, escenarios y resultados en sistemas porcícolas. Versión documentada: v1.2.4-dev. Uso público gratuito con cita; código propietario.",
     "url": "https://aljogaba.github.io/sipro-porcino/"
   },
   {
@@ -14,7 +14,7 @@
     "fullName": "Calculadora epidemiológica para tablas de contingencia",
     "category": "EPIDEMIOLOGÍA",
     "status": "development",
-    "description": "RR, OR, riesgo atribuible, intervalos de confianza, chi cuadrada y visualización epidemiológica para tablas 2 × 2.",
+    "description": "RR, OR, riesgo atribuible, intervalos de confianza, chi cuadrada y visualización epidemiológica para tablas 2 × 2. Versión documentada: v0.4.3-dev. Uso público gratuito con cita; código propietario.",
     "url": "https://aljogaba.github.io/epi-2x2/"
   },
   {
@@ -22,8 +22,8 @@
     "name": "DIMUPorcino",
     "fullName": "Diseño Integral de Muestreo Porcino",
     "category": "MUESTREO",
-    "status": "public",
-    "description": "Diseño de muestreos sanitarios por estado, región, municipio o granja, con flujos por etapa y población.",
+    "status": "development",
+    "description": "Diseño de muestreos sanitarios por estado, región, municipio o granja, con flujos por etapa y población. Versión documentada: v0.5.2-dev. Uso público gratuito con cita; código propietario.",
     "url": "https://aljogaba.github.io/dimu-porcino/"
   },
   {
@@ -32,7 +32,7 @@
     "fullName": "Auditor de calidad e integridad de secuencias FASTA",
     "category": "BIOINFORMÁTICA",
     "status": "development",
-    "description": "Auditoría estructural de secuencias nucleotídicas, encabezados, IDs, alfabetos IUPAC, longitudes, duplicados y comparación exacta de datasets FASTA; exportación CSV y reporte HTML.",
+    "description": "Auditoría estructural de secuencias nucleotídicas, encabezados, IDs, alfabetos IUPAC, longitudes, duplicados y comparación exacta de datasets FASTA; exportación CSV y reporte HTML. Versión documentada: v0.2.0-dev. Uso público gratuito con cita; código propietario.",
     "url": "https://aljogaba.github.io/fastaudit/"
   }
 ]

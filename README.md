@@ -39,7 +39,7 @@ Los contadores se derivan de los archivos de datos; no se mantienen manualmente 
 - DIMUPorcino
 - FASTAudit
 
-GitHub, Mermaid, Python, Quarto, QGIS, Supabase y tecnologías equivalentes pertenecen a infraestructura/Engine Room, no al contador de Tools.
+Las cuatro herramientas se encuentran en desarrollo y validación (`-dev`), son de acceso público gratuito con cita y mantienen código propietario según sus respectivas licencias. El estado de desarrollo no significa acceso restringido. El repositorio de cada herramienta conserva la versión, manual y expediente canónicos; Workstation sólo orienta y enlaza. GitHub, Mermaid, Python, Quarto, QGIS, Supabase y tecnologías equivalentes pertenecen a infraestructura/Engine Room, no al contador de Tools.
 
 ## Componentes principales
 

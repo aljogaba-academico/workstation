@@ -1,25 +1,148 @@
 {
   "technologies": [
-    {"group":"Código y versionado","items":["Git","GitHub","Visual Studio Code"]},
-    {"group":"Documentación reproducible","items":["Quarto","Markdown / QMD","YAML","Pandoc","LaTeX / MiKTeX"]},
-    {"group":"Programación y análisis","items":["Python","R","JavaScript","HTML","CSS"]},
-    {"group":"Datos e infraestructura","items":["Supabase","PostgreSQL","Cloudflare","GitHub Pages","Hostinger","Resend"]},
-    {"group":"Visualización y ciencia","items":["QGIS","Power BI","Mermaid","iTOL","MEGA"]}
+    {
+      "group": "Código y versionado",
+      "items": [
+        "Git",
+        "GitHub",
+        "Visual Studio Code"
+      ]
+    },
+    {
+      "group": "Documentación reproducible",
+      "items": [
+        "Quarto",
+        "Markdown / QMD",
+        "YAML",
+        "Pandoc",
+        "LaTeX / MiKTeX"
+      ]
+    },
+    {
+      "group": "Programación y análisis",
+      "items": [
+        "Python",
+        "R",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Positron"
+      ]
+    },
+    {
+      "group": "Datos e infraestructura",
+      "items": [
+        "Supabase",
+        "PostgreSQL",
+        "Cloudflare",
+        "GitHub Pages",
+        "Hostinger",
+        "Resend"
+      ]
+    },
+    {
+      "group": "Visualización y ciencia",
+      "items": [
+        "QGIS",
+        "Power BI",
+        "Mermaid",
+        "iTOL",
+        "MEGA 12"
+      ]
+    },
+    {
+      "group": "Respaldo documental",
+      "items": [
+        "rclone",
+        "SyncBackFree"
+      ]
+    }
   ],
   "outputs": [
-    {"group":"Datos y análisis","items":["Bases canónicas","Datasets reproducibles","Análisis epidemiológicos","Análisis moleculares","Indicadores productivos"]},
-    {"group":"Visuales","items":["Mapas","Esquemas","Dashboards","Figuras científicas","Árboles y anotaciones"]},
-    {"group":"Documentos","items":["Informes por granja","Informes técnicos","Reportes de secuencias","Propuestas","DOCX","PDF","HTML"]},
-    {"group":"Comunicación","items":["Webs","Presentaciones","Publicaciones científicas","Materiales de transferencia"]}
+    {
+      "group": "Datos y análisis",
+      "items": [
+        "Bases canónicas",
+        "Datasets reproducibles",
+        "Análisis epidemiológicos",
+        "Análisis moleculares",
+        "Indicadores productivos"
+      ]
+    },
+    {
+      "group": "Visuales",
+      "items": [
+        "Mapas",
+        "Esquemas",
+        "Dashboards",
+        "Figuras científicas",
+        "Árboles y anotaciones"
+      ]
+    },
+    {
+      "group": "Documentos",
+      "items": [
+        "Informes por granja",
+        "Informes técnicos",
+        "Reportes de secuencias",
+        "Propuestas",
+        "DOCX",
+        "PDF",
+        "HTML"
+      ]
+    },
+    {
+      "group": "Comunicación",
+      "items": [
+        "Webs",
+        "Presentaciones",
+        "Publicaciones científicas",
+        "Materiales de transferencia"
+      ]
+    }
   ],
   "operations": [
-    {"system":"Investigación académica","label":"Construir portal","command":"python scripts/build_portal.py","note":"Ejecutar desde la raíz del repositorio investigacion-academica."},
-    {"system":"Investigación académica","label":"Previsualizar con Quarto","command":"quarto preview","note":"Levanta la vista local del proyecto Quarto configurado."},
-    {"system":"Proyectos territoriales","label":"Previsualizar con Quarto","command":"quarto preview","note":"Ejecutar en el repositorio territorial cuando se requiera revisar HTML derivado."},
-    {"system":"Cualquier repositorio","label":"Ver estado Git","command":"git status","note":"Comprobación segura antes de commit, pull o cambios estructurales."}
+    {
+      "system": "Investigación académica",
+      "label": "Construir portal",
+      "command": "python scripts/build_portal.py",
+      "note": "Ejecutar desde la raíz del repositorio investigacion-academica."
+    },
+    {
+      "system": "Investigación académica",
+      "label": "Previsualizar con Quarto",
+      "command": "quarto preview",
+      "note": "Levanta la vista local del proyecto Quarto configurado."
+    },
+    {
+      "system": "Proyectos territoriales",
+      "label": "Previsualizar con Quarto",
+      "command": "quarto preview",
+      "note": "Ejecutar en el repositorio territorial cuando se requiera revisar HTML derivado."
+    },
+    {
+      "system": "Cualquier repositorio",
+      "label": "Ver estado Git",
+      "command": "git status",
+      "note": "Comprobación segura antes de commit, pull o cambios estructurales."
+    }
   ],
   "sidequests": [
-    {"id":"smokelab","name":"Smoke Lab","subtitle":"Barbecue · ciencia · fuego lento","status":"ACTIVE","url":"https://aljogaba.github.io/SmokeLab/","repo":"https://github.com/aljogaba/SmokeLab"},
-    {"id":"books","name":"Entre libros y letras","subtitle":"Club de lectura · cultura · memoria","status":"ACTIVE","url":"https://aljogaba.github.io/entre-libros-y-letras/","repo":"https://github.com/aljogaba/entre-libros-y-letras"}
+    {
+      "id": "smokelab",
+      "name": "Smoke Lab",
+      "subtitle": "Barbecue · ciencia · fuego lento",
+      "status": "ACTIVE",
+      "url": "https://aljogaba.github.io/SmokeLab/",
+      "repo": "https://github.com/aljogaba/SmokeLab"
+    },
+    {
+      "id": "books",
+      "name": "Entre libros y letras",
+      "subtitle": "Club de lectura · cultura · memoria",
+      "status": "ACTIVE",
+      "url": "https://aljogaba.github.io/entre-libros-y-letras/",
+      "repo": "https://github.com/aljogaba/entre-libros-y-letras"
+    }
   ]
 }
