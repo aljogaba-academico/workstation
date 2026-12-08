@@ -1,6 +1,6 @@
 # ALJOGABA OS — Infrastructure Relationship Audit
 
-Última revisión: 2026-12-03
+Última revisión: 2026-12-08
 
 ## Fuente canónica pública
 data/infrastructure.json mantiene los diagramas por módulo. data/systems.json y data/missions.json definen sistemas y rutas. El mapa no reemplaza los repositorios propietarios. Los detalles de administración se consultan en el directorio privado del titular, conforme al [modelo de identidad](IDENTITY_AUTHENTICATION_MODEL.md).
@@ -15,3 +15,7 @@ data/infrastructure.json mantiene los diagramas por módulo. data/systems.json y
 
 ## Revisión
 5 sistemas, 19 módulos, 4 herramientas, 36 rutas; 22 diagramas incluyen vistas complementarias. Mantener relaciones confirmadas, distinguir PLANNED, comprobar referencias de nodos y conservar composición visual. Sólo exponer información funcional necesaria. Los documentos públicos no duplican rutas de autenticación; no publicar datos, claves ni detalles administrativos. La revisión de fuentes no equivale a auditoría de cuentas ni prueba de navegación.
+
+## Comprobación de publicación — 2026-12-08
+
+Capturas del titular confirman portada con 5 sistemas, 19 módulos, 4 herramientas y 36 rutas, y ventana DMX / SwineMolecular con los cinco módulos diferenciados y dos enlaces de portada. La captura de Missions corresponde a SwineEpiDataMx; las rutas moleculares se comprobaron en data/missions.json, no mediante interacción visual. Se detectó y corrigió el mapa separado data/professional-ecosystem.json: rama académica distingue proveedores y recursos de DMX Public y SwineMolecular; Supabase queda únicamente en SwineMolecular respecto de esos productos. Sin rutas privadas ni métodos de acceso publicados en los nodos modificados. Validación estructural de IDs y aristas; no equivale a comprobar renderizado de la nueva versión ni navegación de enlaces. El titular señaló dificultad de zoom, desplazamiento y tamaño inicial de ventanas; revisar UX en sesión dedicada de Workstation, sin modificar estilos en esta intervención.

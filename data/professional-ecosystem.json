@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03-pa05-public-safe",
+  "version": "2026-12-08-swinemolecular-public-safe",
   "scope": "Mapa público de identidades, recursos y presencia profesional; los accesos específicos permanecen en documentación privada.",
   "identities": [
     {
@@ -215,7 +215,7 @@
       "root": "academic",
       "label": "GitHub Organization · DiseasesMapMx",
       "kind": "resource",
-      "detail": "Recurso del ecosistema",
+      "detail": "Organización histórica de SwineMolecular",
       "url": "https://github.com/DiseasesMapMx",
       "status": "activo"
     },
@@ -231,7 +231,7 @@
     {
       "id": "cf-dmx",
       "root": "academic",
-      "label": "Cloudflare · DiseasesMapMx",
+      "label": "Cloudflare · SwineMolecular",
       "kind": "infra",
       "detail": "Proveedor de infraestructura; administración privada",
       "status": "activo"
@@ -239,25 +239,23 @@
     {
       "id": "worker-dmx",
       "root": "academic",
-      "label": "Worker · diseasesmapmx-web",
+      "label": "Worker histórico DMX",
       "kind": "resource",
-      "detail": "Recurso del ecosistema",
-      "url": "https://diseasesmapmx-web.diseasesmapmx.workers.dev",
+      "detail": "Compatibilidad histórica; entrada pública redirigida a DMX Public",
       "status": "activo"
     },
     {
       "id": "supabase-dmx",
       "root": "academic",
-      "label": "Supabase · DiseasesMapMx",
+      "label": "Supabase · SwineMolecular",
       "kind": "infra",
-      "detail": "Proveedor de infraestructura; administración privada",
-      "url": "https://supabase.com/dashboard",
+      "detail": "Catálogo privado; no utilizado por DMX Public",
       "status": "activo"
     },
     {
       "id": "render-dmx",
       "root": "academic",
-      "label": "Render · Workspace DiseasesMapMx",
+      "label": "Render · SwineMolecular",
       "kind": "infra",
       "detail": "Proveedor de infraestructura; administración privada",
       "status": "activo"
@@ -265,10 +263,51 @@
     {
       "id": "analysis-engine",
       "root": "academic",
-      "label": "diseasesmapmx-analysis-engine",
+      "label": "Motor científico INGE",
       "kind": "resource",
-      "detail": "Recurso del ecosistema",
-      "url": "https://diseasesmapmx-analysis-engine.onrender.com",
+      "detail": "Motor privado de SwineMolecular",
+      "status": "activo"
+    },
+    {
+      "id": "sm-portal",
+      "root": "academic",
+      "kind": "resource",
+      "label": "SwineMolecular",
+      "detail": "Catálogo privado y colaboración autorizada",
+      "url": "https://swinemolecular-web.diseasesmapmx.workers.dev/",
+      "status": "activo"
+    },
+    {
+      "id": "dmx-public-org",
+      "root": "academic",
+      "kind": "resource",
+      "label": "GitHub · DiseasesMapMx-public",
+      "detail": "Organización independiente",
+      "status": "activo"
+    },
+    {
+      "id": "cf-dmx-public",
+      "root": "academic",
+      "kind": "infra",
+      "label": "Cloudflare · DMX Public",
+      "detail": "Alojamiento independiente",
+      "status": "activo"
+    },
+    {
+      "id": "dmx-public-portal",
+      "root": "academic",
+      "kind": "resource",
+      "label": "DiseasesMapMx Public",
+      "detail": "Consulta pública; snapshots autorizados",
+      "url": "https://diseasesmapmx-public-web.diseasesmapmx-public.workers.dev/",
+      "status": "activo"
+    },
+    {
+      "id": "render-dmx-public",
+      "root": "academic",
+      "kind": "infra",
+      "label": "Render · DMX Public",
+      "detail": "Motor de análisis público independiente",
       "status": "activo"
     },
     {
@@ -559,6 +598,56 @@
       "render-dmx",
       "analysis-engine",
       "aloja"
+    ],
+    [
+      "cf-dmx",
+      "sm-portal",
+      "aloja"
+    ],
+    [
+      "github-dmx",
+      "sm-portal",
+      "código"
+    ],
+    [
+      "supabase-dmx",
+      "sm-portal",
+      "catálogo privado"
+    ],
+    [
+      "analysis-engine",
+      "sm-portal",
+      "motor privado"
+    ],
+    [
+      "academic",
+      "dmx-public-org",
+      "recurso científico"
+    ],
+    [
+      "academic",
+      "cf-dmx-public",
+      "infraestructura independiente"
+    ],
+    [
+      "academic",
+      "render-dmx-public",
+      "infraestructura independiente"
+    ],
+    [
+      "dmx-public-org",
+      "dmx-public-portal",
+      "código"
+    ],
+    [
+      "cf-dmx-public",
+      "dmx-public-portal",
+      "aloja"
+    ],
+    [
+      "render-dmx-public",
+      "dmx-public-portal",
+      "análisis público"
     ],
     [
       "episuis",
