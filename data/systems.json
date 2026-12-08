@@ -68,36 +68,40 @@
   {
     "id": "diseasesmapmx",
     "code": "DMX",
-    "name": "DiseasesMapMx",
+    "name": "DMX / SwineMolecular",
     "status": "hybrid",
     "critical": true,
-    "description": "Plataforma molecular para consulta pública, exploración, análisis de secuencias, curación del catálogo y servicios de colaboración.",
+    "description": "Dos productos independientes: DiseasesMapMx ofrece consulta y análisis público; SwineMolecular conserva catálogo privado, curación y colaboración autorizada. Intercambio manual de snapshots autorizados.",
     "modules": [
       {
-        "name": "Portal público",
-        "description": "Información, contexto y consulta pública de PRRSV y PCV2."
+        "name": "DMX · Portal público",
+        "description": "Información pública PRRSV y PCV2 en despliegue independiente."
       },
       {
-        "name": "Dashboard",
-        "description": "Exploración epidemiológica, molecular, temporal y geográfica del catálogo."
+        "name": "DMX · Dashboard",
+        "description": "Exploración del snapshot público autorizado; sin acceso al catálogo privado."
       },
       {
-        "name": "Sequence Analysis",
-        "description": "Referencia cercana, comparación molecular, aminoácidos y comparadores vacunales/referenciales."
+        "name": "DMX · Sequence Analysis",
+        "description": "Análisis público de referencia cercana con motor independiente, sin recepción de casos."
       },
       {
-        "name": "Catálogo molecular y curación",
-        "description": "Registro maestro, QC, anotación, roles, repositorio canónico y construcción de datasets."
+        "name": "SM · Catálogo molecular y curación",
+        "description": "Registro científico maestro privado, QC, curación, clasificación y datasets trazables."
       },
       {
-        "name": "Portal de colaboradores",
-        "description": "Flujo para laboratorios y organizaciones: casos, secuencias, procesamiento y entrega de resultados."
+        "name": "SM · Portal de colaboradores",
+        "description": "Colaboración científica autorizada, casos, QC, análisis e informes; nuevos acuerdos por definir."
       }
     ],
     "links": [
       {
-        "label": "WEB / PRODUCTION",
-        "url": "https://diseasesmapmx-web.diseasesmapmx.workers.dev"
+        "label": "DISEASESMAPMX PUBLIC",
+        "url": "https://diseasesmapmx-public-web.diseasesmapmx-public.workers.dev/"
+      },
+      {
+        "label": "SWINEMOLECULAR",
+        "url": "https://swinemolecular-web.diseasesmapmx.workers.dev/"
       }
     ]
   },

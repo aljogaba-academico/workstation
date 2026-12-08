@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03-pa05-public-safe",
+  "version": "2026-12-08-molecular-separation-public-safe",
   "accessRegistry": [
     {
       "provider": "GitHub",
@@ -42,7 +42,7 @@
         {
           "identity": "ALJOGABA ACADEMIC",
           "handle": "Identidad gestionada · referencia privada",
-          "resources": "Despliegues DMX y SEDMX"
+          "resources": "Despliegues DMX Public, SwineMolecular y SEDMX"
         }
       ]
     },
@@ -57,7 +57,7 @@
         {
           "identity": "ALJOGABA ACADEMIC",
           "handle": "Identidad gestionada · referencia privada",
-          "resources": "Datos de DiseasesMapMx"
+          "resources": "Datos privados de SwineMolecular"
         },
         {
           "identity": "Administración técnica EPISUIS",
@@ -77,7 +77,7 @@
         {
           "identity": "ALJOGABA ACADEMIC",
           "handle": "Identidad gestionada · referencia privada",
-          "resources": "Motor de análisis DMX"
+          "resources": "Motores independientes DMX Public y SwineMolecular"
         }
       ]
     },
@@ -671,80 +671,23 @@
     },
     {
       "system": "diseasesmapmx",
-      "module": "Portal público",
-      "summary": "Frontend público canónico de DiseasesMapMx.",
+      "module": "DMX · Portal público",
+      "summary": "Información pública PRRSV y PCV2 en despliegue independiente.",
       "nodes": [
         {
           "id": "m",
-          "label": "Portal público",
+          "label": "DMX · Portal público",
           "type": "module"
         },
         {
           "id": "src",
-          "label": "Fuente web privada DMX",
-          "type": "source",
-          "account": "ALJOGABA ACADEMIC · administración privada"
+          "label": "Web DMX Public",
+          "type": "source"
         },
         {
           "id": "dep",
-          "label": "Cloudflare Worker: diseasesmapmx-web",
-          "type": "deploy",
-          "account": "ALJOGABA ACADEMIC · administración privada"
-        }
-      ],
-      "edges": [
-        [
-          "m",
-          "src",
-          "frontend canónico"
-        ],
-        [
-          "src",
-          "dep",
-          "production deploy"
-        ]
-      ],
-      "note": "Frontend público desplegado en Cloudflare."
-    },
-    {
-      "system": "diseasesmapmx",
-      "module": "Dashboard",
-      "summary": "Dashboard público actualmente alimentado por archivos aislados del repo; la migración a datasets de Production está planeada.",
-      "nodes": [
-        {
-          "id": "m",
-          "label": "Dashboard",
-          "type": "module"
-        },
-        {
-          "id": "src",
-          "label": "Fuente web DMX",
-          "type": "source",
-          "account": "ALJOGABA ACADEMIC · administración privada"
-        },
-        {
-          "id": "dep",
-          "label": "Cloudflare Worker: diseasesmapmx-web",
-          "type": "deploy",
-          "account": "ALJOGABA ACADEMIC · administración privada"
-        },
-        {
-          "id": "csv",
-          "label": "Dataset publicado",
-          "type": "data",
-          "account": "ALJOGABA ACADEMIC · administración privada"
-        },
-        {
-          "id": "geo",
-          "label": "Geometrías públicas",
-          "type": "data",
-          "account": "ALJOGABA ACADEMIC · administración privada"
-        },
-        {
-          "id": "datasets",
-          "label": "Production datasets curados/reproducibles [PLANNED]",
-          "type": "planned",
-          "account": "ALJOGABA ACADEMIC · administración privada"
+          "label": "Cloudflare · DMX Public",
+          "type": "deploy"
         }
       ],
       "edges": [
@@ -756,66 +699,105 @@
         [
           "src",
           "dep",
-          "deploy"
+          "publicación"
+        ]
+      ],
+      "note": "Entrada histórica redirige a DMX Public. Sin dependencia de SM."
+    },
+    {
+      "system": "diseasesmapmx",
+      "module": "DMX · Dashboard",
+      "summary": "Exploración del snapshot público autorizado; sin acceso al catálogo privado.",
+      "nodes": [
+        {
+          "id": "m",
+          "label": "DMX · Dashboard",
+          "type": "module"
+        },
+        {
+          "id": "src",
+          "label": "Web DMX Public",
+          "type": "source"
+        },
+        {
+          "id": "dep",
+          "label": "Cloudflare · DMX Public",
+          "type": "deploy"
+        },
+        {
+          "id": "csv",
+          "label": "Snapshot público autorizado",
+          "type": "data"
+        },
+        {
+          "id": "geo",
+          "label": "Geometrías públicas",
+          "type": "data"
+        },
+        {
+          "id": "export",
+          "label": "SwineMolecular · producto autorizado",
+          "type": "source"
+        }
+      ],
+      "edges": [
+        [
+          "m",
+          "src",
+          "frontend"
+        ],
+        [
+          "src",
+          "dep",
+          "publicación"
         ],
         [
           "m",
           "csv",
-          "datos actuales"
+          "datos"
         ],
         [
           "m",
           "geo",
-          "geografía actual"
+          "geografía"
         ],
         [
-          "datasets",
-          "m",
-          "actualización futura",
-          "planned"
+          "export",
+          "csv",
+          "entrega manual autorizada"
         ]
       ],
-      "note": "Archivos de datos publicados; evolución pendiente según proyecto."
+      "note": "Sin API, sincronización o acceso directo al catálogo privado."
     },
     {
       "system": "diseasesmapmx",
-      "module": "Sequence Analysis",
-      "summary": "Servicio web de análisis de secuencias con frontend Cloudflare y backend científico privado en Render.",
+      "module": "DMX · Sequence Analysis",
+      "summary": "Análisis público de referencia cercana con motor independiente, sin recepción de casos.",
       "nodes": [
         {
           "id": "m",
-          "label": "Sequence Analysis",
+          "label": "DMX · Sequence Analysis",
           "type": "module"
         },
         {
           "id": "front",
-          "label": "Interfaz de análisis DMX",
-          "type": "source",
-          "account": "ALJOGABA ACADEMIC · administración privada"
+          "label": "Web DMX Public",
+          "type": "source"
         },
         {
           "id": "dep",
-          "label": "Cloudflare Worker: diseasesmapmx-web",
-          "type": "deploy",
-          "account": "ALJOGABA ACADEMIC · administración privada"
+          "label": "Cloudflare · DMX Public",
+          "type": "deploy"
         },
         {
           "id": "engine",
-          "label": "Motor científico privado",
-          "type": "source",
-          "account": "ALJOGABA ACADEMIC · administración privada"
+          "label": "Motor público independiente",
+          "type": "source"
         },
         {
           "id": "render",
-          "label": "Render · motor de análisis",
-          "type": "deploy",
-          "account": "ALJOGABA ACADEMIC · administración privada"
-        },
-        {
-          "id": "db",
-          "label": "Datos DMX",
-          "type": "backend",
-          "account": "ALJOGABA ACADEMIC · administración privada"
+          "label": "Render · análisis público",
+          "type": "deploy"
         }
       ],
       "edges": [
@@ -832,29 +814,24 @@
         [
           "front",
           "render",
-          "POST /analyze"
+          "análisis transitorio"
         ],
         [
           "engine",
           "render",
-          "backend canónico / deploy"
-        ],
-        [
-          "render",
-          "db",
-          "telemetría y persistencia privada"
+          "backend"
         ]
       ],
-      "note": "Motor científico en Render y frontend Cloudflare."
+      "note": "Sin Supabase molecular ni recepción de casos."
     },
     {
       "system": "diseasesmapmx",
-      "module": "Catálogo molecular y curación",
-      "summary": "Administración científica, staging y catálogo molecular canónico; el motor se usa como herramienta auxiliar de curación, no como paso obligatorio de toda importación administrativa.",
+      "module": "SM · Catálogo molecular y curación",
+      "summary": "Registro científico maestro privado, QC, curación, clasificación y datasets trazables.",
       "nodes": [
         {
           "id": "m",
-          "label": "Catálogo molecular y curación",
+          "label": "SM · Catálogo molecular y curación",
           "type": "module"
         },
         {
@@ -865,13 +842,13 @@
         },
         {
           "id": "dep",
-          "label": "Cloudflare Worker: diseasesmapmx-web",
+          "label": "Cloudflare · SwineMolecular",
           "type": "deploy",
           "account": "ALJOGABA ACADEMIC · administración privada"
         },
         {
           "id": "db",
-          "label": "Base de datos DMX",
+          "label": "Supabase · catálogo privado",
           "type": "backend",
           "account": "ALJOGABA ACADEMIC · administración privada"
         },
@@ -883,7 +860,7 @@
         },
         {
           "id": "engine",
-          "label": "Motor auxiliar de análisis",
+          "label": "Motor científico privado · INGE",
           "type": "service",
           "account": "ALJOGABA ACADEMIC · administración privada"
         },
@@ -925,16 +902,16 @@
           "consulta"
         ]
       ],
-      "note": "Curación humana y catálogo privado; arquitectura vigente sin separación futura implementada."
+      "note": "Catálogo original preservado, lectura y autenticación verificadas."
     },
     {
       "system": "diseasesmapmx",
-      "module": "Portal de colaboradores",
-      "summary": "Recepción autenticada de lotes, autorización administrativa, AUTO-QC, análisis, informes privados y apertura posterior de curación.",
+      "module": "SM · Portal de colaboradores",
+      "summary": "Colaboración científica autorizada, casos, QC, análisis e informes; nuevos acuerdos por definir.",
       "nodes": [
         {
           "id": "m",
-          "label": "Portal de colaboradores",
+          "label": "SM · Portal de colaboradores",
           "type": "module"
         },
         {
@@ -945,7 +922,7 @@
         },
         {
           "id": "dep",
-          "label": "Cloudflare Worker: diseasesmapmx-web",
+          "label": "Cloudflare · SwineMolecular",
           "type": "deploy",
           "account": "ALJOGABA ACADEMIC · administración privada"
         },
@@ -963,7 +940,7 @@
         },
         {
           "id": "render",
-          "label": "analysis-engine / Render",
+          "label": "Motor científico privado · INGE",
           "type": "service",
           "account": "ALJOGABA ACADEMIC · administración privada"
         },
@@ -1017,7 +994,7 @@
           "informe / liberación"
         ]
       ],
-      "note": "Flujo privado con autorización y entrega de informes; sin exponer rutas de administración."
+      "note": "Infraestructura conservada; nuevos acuerdos y pruebas completas pendientes."
     },
     {
       "system": "proyectos",

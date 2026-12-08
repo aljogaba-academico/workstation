@@ -28,7 +28,7 @@ Los contadores se derivan de los archivos de datos; no se mantienen manualmente 
 
 1. **Perfil profesional** — Web profesional, Herramientas, CV canónico, Notas técnicas.
 2. **EPISUIS** — Web EPISUIS, Vigilancia EPISUIS, EPISUIS Producción y EPISUIS Analítica (prototipo local privado). SwineEpiDataMx integra esta familia de productos y conserva un nodo técnico propio.
-3. **DiseasesMapMx** — Portal público, Dashboard, Sequence Analysis, Catálogo molecular y curación, Portal de colaboradores.
+3. **DMX / SwineMolecular** — nodo de navegación molecular: DMX Public (portal, dashboard y análisis independiente); SwineMolecular (catálogo/curación y colaboración autorizada). Productos separados, intercambio manual de snapshots autorizados.
 4. **Gestión de proyectos científicos** — Proyectos territoriales, Investigación académica, Conocimiento científico aplicado y Cuaderno de trabajo.
 5. **SwineEpiDataMx** — Administración y documentación, Infraestructura de datos. Producto de la familia EPISUIS con infraestructura de datos privada independiente y portada pública en Cloudflare Pages; investigación y datos autorizados separados de la oferta tecnológica; administración autenticada pendiente.
 

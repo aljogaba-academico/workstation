@@ -9,7 +9,7 @@ data/infrastructure.json mantiene los diagramas por módulo. data/systems.json y
 - Perfil profesional: fuentes propias y derivados públicos en GitHub Pages; herramientas científicas de acceso gratuito con cita y código propietario.
 - Familia EPISUIS: web en GitHub Pages y dominio propio; Vigilancia con Cloudflare Pages, Supabase y Resend; Producción con Cloudflare Workers y Supabase; Analítica privada local con R/Shiny/Quarto, importaciones autorizadas y SEDMX previsto.
 - SwineEpiDataMx pertenece a la familia EPISUIS; conserva nodo técnico propio, portada Cloudflare Pages, base PostgreSQL/PostGIS privada e independiente y administración/exportación futuras. No confundir adscripción empresarial con cuenta de acceso ni permiso de uso de datos.
-- DMX: portal, dashboard, motor Render, catálogo y colaboradores según arquitectura vigente; no implementar ni representar como activa la separación pendiente.
+- DMX / SwineMolecular (2026-12-08): un nodo de navegación para conservar cinco sistemas del radar, no infraestructura compartida. DMX Public dispone de web y motor independientes, dashboard estático, análisis transitorio sin recepción de casos ni acceso a Supabase molecular. SwineMolecular conserva catálogo/curación, colaboración autorizada, Supabase y motor privado. Intercambio manual de snapshots autorizados. Entrada histórica redirige a DMX Public. Enlaces de portada exclusivamente; no rutas administrativas, credenciales ni datos privados. Nomenclature Lab fuera del runtime.
 - Gestión de proyectos científicos: repositorios privados de proyectos, investigación, conocimiento aplicado y cuaderno; no publicar contenidos.
 - Side Quests: recursos culturales propios y derivados públicos autorizados.
 

@@ -202,11 +202,11 @@
   {
     "id": "molecular-explore",
     "category": "Inteligencia molecular",
-    "name": "Explorar datos moleculares",
-    "description": "Consultar distribuciones, diversidad y patrones del catálogo molecular.",
+    "name": "Explorar datos publicados",
+    "description": "Distribuciones del snapshot público, no del catálogo privado.",
     "primarySystem": "diseasesmapmx",
     "route": [
-      "Catálogo",
+      "DMX Public",
       "Dashboard",
       "Filtros",
       "Visualización",
@@ -247,11 +247,11 @@
     "id": "sequence-analysis",
     "category": "Inteligencia molecular",
     "name": "Analizar una secuencia",
-    "description": "Pasar de una secuencia y sus metadatos a una interpretación molecular trazable.",
+    "description": "Análisis público preliminar, sin incorporación al repositorio.",
     "primarySystem": "diseasesmapmx",
     "route": [
+      "DMX Public",
       "Secuencia / FASTA",
-      "Sequence Analysis",
       "QC",
       "Referencia cercana",
       "Interpretación"
@@ -261,41 +261,41 @@
     "id": "sequence-compare",
     "category": "Inteligencia molecular",
     "name": "Comparar secuencia con referencias o vacunas",
-    "description": "Examinar identidad, traducción y diferencias relevantes frente a comparadores definidos.",
+    "description": "Comparación pública sin persistencia en SwineMolecular.",
     "primarySystem": "diseasesmapmx",
     "route": [
+      "DMX Public",
       "Secuencia",
       "Comparadores",
       "Nucleótidos / aminoácidos",
-      "Diferencias",
       "Reporte"
     ]
   },
   {
     "id": "sequence-submit",
     "category": "Inteligencia molecular",
-    "name": "Enviar secuencia para incorporación",
-    "description": "Someter una secuencia candidata para revisión, curación y eventual incorporación al catálogo.",
+    "name": "Aportar secuencias mediante colaboración autorizada",
+    "description": "Requiere acuerdo y acceso habilitado; no envío desde DMX Public.",
     "primarySystem": "diseasesmapmx",
     "route": [
-      "Secuencia",
-      "Metadatos",
-      "Envío",
+      "SwineMolecular",
+      "Colaboración autorizada",
+      "Secuencias / metadatos",
       "Revisión",
-      "Curación / catálogo"
+      "Curación"
     ]
   },
   {
     "id": "sequence-curate",
     "category": "Inteligencia molecular",
     "name": "Curar una secuencia",
-    "description": "Revisar QC, identidad, metadatos, interpretación y roles dentro del registro maestro.",
+    "description": "Revisar identidad, QC, metadatos y clasificación en SwineMolecular.",
     "primarySystem": "diseasesmapmx",
     "route": [
-      "Admin / curación",
+      "SwineMolecular",
+      "Curación científica",
       "QC",
       "Anotación",
-      "Roles / referencias",
       "Registro maestro"
     ]
   },
@@ -303,10 +303,10 @@
     "id": "molecular-dataset",
     "category": "Inteligencia molecular",
     "name": "Construir un dataset molecular",
-    "description": "Derivar un conjunto reproducible desde el catálogo canónico con criterios explícitos y, cuando proceda, auditar el FASTA con FASTAudit antes de congelar el dataset.",
+    "description": "Conjunto reproducible de SwineMolecular; publicación externa sólo autorizada.",
     "primarySystem": "diseasesmapmx",
     "route": [
-      "Catálogo canónico",
+      "SwineMolecular",
       "Criterios",
       "Selección",
       "QC / FASTAudit (opcional)",
@@ -318,12 +318,13 @@
     "id": "collaborator-case",
     "category": "Inteligencia molecular",
     "name": "Procesar un caso de colaborador",
-    "description": "Seguir el flujo de convenio desde la recepción del caso hasta la entrega de resultados.",
+    "description": "Capacidad conservada, condicionada a acuerdo y habilitación.",
     "primarySystem": "diseasesmapmx",
     "route": [
-      "Portal de colaboradores",
+      "SwineMolecular",
+      "Colaboración autorizada",
       "Caso / lote",
-      "QC / procesamiento",
+      "QC / análisis",
       "Informes",
       "Entrega"
     ]
